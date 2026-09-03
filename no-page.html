@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @font-face {
+            font-family: "vazirmatn";
+            src: url(./assets/fonts/vazirmatn/Vazirmatn-Regular.woff2) format("woff2");
+        }
+
+        @font-face {
+            font-family: "bold";
+            src: url(./assets/font/Vazirmatn-Bold.woff2) format("woff2");
+        }
+
+        @font-face {
+            font-family: "semi-bold";
+            src: url(./assets/font/Vazirmatn-SemiBold.woff2) format("woff2");
+        }
+
+        .font {
+            font-family: "semi-bold";
+            font-size: xx-large;
+            text-align: center;
+            margin-top: 25%;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .buttons button {
+            font-family: "semi-bold";
+            font-size: 20px;
+            padding: 10px 30px;
+        }
+
+        .font3{
+            font-family: "semi-bold";
+            font-size: small;
+        }
+
+        @media (max-width: 576px) {
+            body {
+                height: 100vh;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .font2 {
+                margin-top: 0;
+            }
+
+            .buttons {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body style="background-color: pink;">
+    <div>
+        <h1 class="font font2">نه نداریم باید زنم شی</h1>
+    </div class="buttons">
+    <a href="./index.html">
+        <button class="font3">برگشت به صفحه ی اصلی</button>
+    </a>
+</body>
+</html>
